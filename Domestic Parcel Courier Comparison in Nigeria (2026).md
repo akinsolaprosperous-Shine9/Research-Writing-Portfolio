@@ -2,7 +2,7 @@
 
 **Summary**: Small businesses and online sellers in Nigeria choose among three established express couriers based on delivery speed, branch access, tracking tools, and parcel cover. GIG Logistics (GIGL) suits social sellers and e-commerce orders needing mobile booking and payment on delivery, Red Star Express (FedEx licensee in Nigeria) suits insured parcels and signature proof of delivery, and DHL Express suits businesses that also ship cross-border from the same account.
 
-#Side-by-Side Comparison#
+**Side-by-Side Comparison**
 
 | Feature  | GIG Logistics (GIGL)  | Red Star Express (FedEx Nigeria)  | DHL Express Nigeria  |
 | :---- | :---- | :---- | :---- |
