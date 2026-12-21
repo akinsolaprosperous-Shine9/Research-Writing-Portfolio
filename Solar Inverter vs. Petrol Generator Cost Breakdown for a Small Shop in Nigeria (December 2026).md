@@ -1,4 +1,4 @@
-**Solar Inverter vs. Petrol Generator Cost Breakdown for a Small Shop in Nigeria (December 2026\)**
+# Solar Inverter vs. Petrol Generator Cost Breakdown for a Small Shop in Nigeria (December 2026\) #
 
 **Summary:** For a small Nigerian retail shop, salon, or business centre running lights, fans, POS terminals, a laptop, and a small fridge, a 1.5kVA solar inverter paired with a 2.5kWh lithium battery costs roughly five times more upfront than a small petrol generator, yet overtakes the generator in total spending in under 11 months under heavy daily runtime (4 litres of petrol per day, 26 trading days per month at ₦1,159/litre).
 
