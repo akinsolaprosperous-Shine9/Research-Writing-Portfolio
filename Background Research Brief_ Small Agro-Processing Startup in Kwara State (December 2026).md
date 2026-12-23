@@ -1,4 +1,4 @@
-**Background Research Brief: Small Agro-Processing Startup in Kwara State (December 2026\)**
+# Background Research Brief: Small Agro-Processing Startup in Kwara State (December 2026\) #
 
 **Summary:** Kwara State gives a small agro-processing startup direct access to high-volume raw crops—led by cassava (1.2 million MT baseline output), yam (1.2 million MT), rice (500,000 MT), and soybeans (90,000 MT)—plus geographic access to both northern and southern Nigerian markets. For a lean entrant, small-batch cassava processing (garri, fufu, or starch) or soybean/maize flour milling lowers raw-material risk compared with capital-heavy export lines, provided the startup plans early for feeder-road transport, reliable power, and storage.
 
