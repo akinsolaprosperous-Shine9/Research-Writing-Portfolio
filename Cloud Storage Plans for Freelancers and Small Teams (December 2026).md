@@ -1,4 +1,4 @@
-**Cloud Storage Plans for Freelancers and Small Teams (December 2026\)**
+# Cloud Storage Plans for Freelancers and Small Teams (December 2026\) #
 
 **Summary:** Solo freelancers who mostly deliver Google Docs and PDFs pay the lowest entry cost with Google One Basic (\$1.99/month in the US; about ₦2,950/month in Nigeria), Microsoft 365 Personal or Business Basic fits writers and consultants who need desktop or web Word and Excel alongside 1 TB of OneDrive storage, and Dropbox fits creative or agency teams that regularly send 50 GB–100 GB client deliverables with password-protected links.
 
@@ -45,7 +45,7 @@ Dropbox has no low-cost 100 GB or 200 GB paid tier: after its 2 GB free Basic pl
 9\. Brault — Dropbox Pricing 2026 Breakdown (December 10, 2026): [https\://brault.app/blog/creative-asset-management/dropbox-pricing](https://brault.app/blog/creative-asset-management/dropbox-pricing)
 
 Yours Sincerely,  
-Akinsola Prosperous  
+Akinsola Prosperous Temiloluwa 
 [B.sc](http://B.sc) Information Technology  
 National Open University of Nigeria  
 [akinsolaprosperous@gmail.com](mailto:akinsolaprosperous@gmail.com)  
