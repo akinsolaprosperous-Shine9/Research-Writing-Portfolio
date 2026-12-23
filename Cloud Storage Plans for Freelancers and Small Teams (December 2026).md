@@ -6,11 +6,11 @@
 
 | Feature  | Google One (Drive / Gmail / Photos)  | Microsoft 365 & OneDrive  | Dropbox  |
 | :---- | :---- | :---- | :---- |
-| Free tier  | 15 GB (counts toward paid plan total)  | 5 GB free OneDrive with a Microsoft account	  | 	2 GB (Basic); 2 GB transfer cap  |
-| Entry paid plan (solo)  | Basic: \$1.99/mo (100 GB; \~₦2,950/mo in Nigeria) or Standard: \$2.99/mo (200 GB)  | Microsoft 365 Basic: \$1.99/mo or \$19.99/yr (100 GB, web/mobile apps only)	  | Plus: 9.99/mobilledyearly(11.99/mo monthly), 1 person, 2 TB  |
-| Mid-tier / productivity  | 2 TB option: \$9.99/mo; Google AI Pro: \$19.99/mo (5 TB \+ Gemini features)	  | Microsoft 365 Personal: \$99.99/yr or \$9.99/mo regular (1 TB \+ desktop Office & Copilot)  | Standard: 15/user/mobilledyearly(18/user/mo monthly), starts at 3 TB  |
-| Small-team option  | Family sharing with up to 5 additional people on paid plans  | Business Basic: 7.00/user/moyearly(5.40 without Teams); 1 TB/user, custom email  | Standard (1+ users, admin console, 180-day restore) or Advanced (\$24/user/mo yearly, 3+ users, 15 TB)  |
-| Large file & link controls  | Shareable Drive links with viewer, commenter, and editor roles  | OneDrive sharing, encryption, coauthoring, and ransomware protection	  | Dropbox Transfer up to 50 GB (Plus) or 100 GB (Standard+); password/expiring links on Standard+  |
+| **Free tier**  | 15 GB (counts toward paid plan total)  | 5 GB free OneDrive with a Microsoft account	  | 	2 GB (Basic); 2 GB transfer cap  |
+| **Entry paid plan (solo)**  | Basic: \$1.99/mo (100 GB; \~₦2,950/mo in Nigeria) or Standard: \$2.99/mo (200 GB)  | Microsoft 365 Basic: \$1.99/mo or \$19.99/yr (100 GB, web/mobile apps only)	  | Plus: 9.99/mobilledyearly(11.99/mo monthly), 1 person, 2 TB  |
+| **Mid-tier / productivity**  | 2 TB option: \$9.99/mo; Google AI Pro: \$19.99/mo (5 TB \+ Gemini features)	  | Microsoft 365 Personal: \$99.99/yr or \$9.99/mo regular (1 TB \+ desktop Office & Copilot)  | Standard: 15/user/mobilledyearly(18/user/mo monthly), starts at 3 TB  |
+| **Small-team option**  | Family sharing with up to 5 additional people on paid plans  | Business Basic: 7.00/user/moyearly(5.40 without Teams); 1 TB/user, custom email  | Standard (1+ users, admin console, 180-day restore) or Advanced (\$24/user/mo yearly, 3+ users, 15 TB)  |
+| **Large file & link controls**  | Shareable Drive links with viewer, commenter, and editor roles  | OneDrive sharing, encryption, coauthoring, and ransomware protection	  | Dropbox Transfer up to 50 GB (Plus) or 100 GB (Standard+); password/expiring links on Standard+  |
 
 **Key Findings by Provider**
 
