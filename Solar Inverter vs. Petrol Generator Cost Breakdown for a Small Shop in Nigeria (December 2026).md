@@ -13,11 +13,11 @@
 
 | Cost Item  | 1.5kVA Solar Inverter \+ 2.5kWh Lithium  | Small Petrol Generator (Illustrative)  |
 | :---- | :---- | :---- |
-| Upfront purchase & setup  | ₦1,765,000 (installed benchmark)  | ₦350,000 (illustrative shop unit)  |
-| Monthly fuel spend  | ₦0	  | ₦120,536 (104 litres × ₦1,159)  |
-| Monthly servicing & upkeep  | \~₦1,667 (₦20,000/year allowance)  | 	₦12,000 (oil and routine service)  |
-| 12-month cumulative cost  | ₦1,785,000  | ₦1,940,432  |
-| 24-month cumulative cost  | ₦1,805,000  | ₦3,530,864  |
+| **Upfront purchase & setup**  | ₦1,765,000 (installed benchmark)  | ₦350,000 (illustrative shop unit)  |
+| **Monthly fuel spend**  | ₦0	  | ₦120,536 (104 litres × ₦1,159)  |
+| **Monthly servicing & upkeep**  | \~₦1,667 (₦20,000/year allowance)  | 	₦12,000 (oil and routine service)  |
+| **12-month cumulative cost**  | ₦1,785,000  | ₦1,940,432  |
+| **24-month cumulative cost**  | ₦1,805,000  | ₦3,530,864  |
 
 **Key Findings**
 
