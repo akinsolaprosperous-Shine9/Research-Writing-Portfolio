@@ -1,4 +1,4 @@
-**Why Busy Nigerian Small Businesses Still Run Out of Cash (and 5 Habits That Fix It)**
+# Why Busy Nigerian Small Businesses Still Run Out of Cash (and 5 Habits That Fix It) #
 
 **Picture this:** your phone buzzes with transfer alerts all week, customers keep placing orders, and by Friday evening you still have to borrow money to restock. If that sounds familiar, you do not necessarily have a sales problem—you have a timing and record-keeping problem.  
 Profit tells you whether your pricing works on paper. Cash flow tells you whether you can pay your supplier today. Under Nigeria's 2026 tax rules, keeping clean daily records is no longer just good business sense either—it is what proves you qualify for small-business tax relief.
