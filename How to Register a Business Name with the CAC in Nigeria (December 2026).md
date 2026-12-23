@@ -1,4 +1,4 @@
-**How to Register a Business Name with the CAC in Nigeria (December 2026\)**
+# How to Register a Business Name with the CAC in Nigeria (December 2026\) #
 
 You can register a Nigerian Business Name (sole proprietorship or partnership) yourself from start to finish on the Corporate Affairs Commission's AI-powered Company Registration Portal (icrp.cac.gov.ng) without hiring a lawyer or visiting a CAC branch. Budget roughly ₦21,000 to ₦22,000 in statutory and AI service charges (₦1,000 name reservation, ₦20,000 Business Name filing fee under the 2025 Gazette schedule, plus CAC's April 2026 AI service charges of ₦200 for name reservation and ₦500 for Business Name filing, excluding gateway charges).
 
