@@ -1,4 +1,4 @@
-**SabiCool 20L Portable Insulated Cooler Box — E-Commerce Product Page**
+# SabiCool 20L Portable Insulated Cooler Box — E-Commerce Product Page #
 
 Portfolio note: Sample physical product description written for a fictional consumer item (SabiCool 20L) to demonstrate e-commerce copywriting structure.
 
